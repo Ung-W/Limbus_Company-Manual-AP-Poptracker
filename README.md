@@ -23,7 +23,11 @@ As [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases/l
 
 ### Sidebar
 
-Tracks Sinners, keywords, sinner specific keys, Mirror Dungeon Buffs and Mirror Dungeons Shop unlockable ability
+Tracks Sinners, keywords, sinner specific keys, Mirror Dungeon Buffs and Mirror Dungeons Shop unlockable abilityg
+
+### Broadcast View
+
+Allows an independant view of the item sidebar if you want the window to be visible at all time, regardless of the main window, for streaming / videos for exemple
 
 ### ID Tracker
 
