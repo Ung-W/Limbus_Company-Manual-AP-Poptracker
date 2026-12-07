@@ -17,11 +17,35 @@
     },
     {
         "name": "Skill Replacement Unlock",
-        "type": "toggle",
+        "type": "progressive",
         "img": "images/items/MDBonus/skillreplacementunlock.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "skillreplacementunlock"
+    },
+    {
+        "name": "Skill Replacement Skill 1 to Skill 2",
+        "type": "toggle",
+        "img": "images/items/MDBonus/Tier1.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "skillreplace_1_2"
+    },
+    {
+        "name": "Skill Replacement Skill 2 to Skill 3",
+        "type": "toggle",
+        "img": "images/items/MDBonus/Tier2.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "skillreplace_2_3"
+    },
+    {
+        "name": "Skill Replacement Skill 1 to Skill 3",
+        "type": "toggle",
+        "img": "images/items/MDBonus/Tier3.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "skillreplace_1_3"
     },
     {
         "name": "Interstellar Travel",
@@ -422,12 +446,44 @@
         "codes": "starofthebeginning"
     },
     {
-        "name": "Craft EGO Slot Unlock",
-        "type": "toggle",
+        "name": "Craft EGO Gift Unlock",
+        "type": "progressive",
         "img": "images/items/MDBonus/craftegosunlock.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "craftegosunlock"
+    },
+    {
+        "name": "Craft EGO Gift Tier 1",
+        "type": "toggle",
+        "img": "images/items/MDBonus/Tier1.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "craftego_t1"
+    },
+    {
+        "name": "Craft EGO Gift Tier 2",
+        "type": "toggle",
+        "img": "images/items/MDBonus/Tier2.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "craftego_t2"
+    },
+    {
+        "name": "Craft EGO Gift Tier 3",
+        "type": "toggle",
+        "img": "images/items/MDBonus/Tier3.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "craftego_t3"
+    },
+    {
+        "name": "Craft EGO Gift Tier 4",
+        "type": "toggle",
+        "img": "images/items/MDBonus/Tier4.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "craftego_t4"
     },
     {
         "name": "missingsomesinnerstoreachyourgoal",
@@ -624,5 +680,45 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "aleph"
+    },
+    {
+        "name": "Durante - Ira Unlock",
+        "type": "toggle",
+        "img": "images/items/Durante/Ira.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ira"
+    },
+    {
+        "name": "Durante - Luxuria Unlock",
+        "type": "toggle",
+        "img": "images/items/Durante/Luxuria.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "luxuria"
+    },
+    {
+        "name": "Durante - Morositas Unlock",
+        "type": "toggle",
+        "img": "images/items/Durante/Morositas.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "morositas"
+    },
+    {
+        "name": "Durante - Pigritia Unlock",
+        "type": "toggle",
+        "img": "images/items/Durante/Pigritia.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "pigritia"
+    },
+    {
+        "name": "Durante - Superbia Unlock",
+        "type": "toggle",
+        "img": "images/items/Durante/Superbia.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "superbia"
     }
 ]

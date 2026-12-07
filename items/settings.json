@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Craft EGO option",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Craft EGO is not set to progressive",
+                "img": "images/settings/CoinOff.png",
+                "img_mods": "@disabled",
+                "codes": "opt_craft_prog,opt_craft_prog_false"
+            },
+            {
+                "name": "Craft EGO is set to progressive",
+                "img": "images/settings/CoinOn.png",
+                "codes": "opt_craft_prog,opt_craft_prog_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Skill Replacement split option",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Skill Replacement is split by tiers",
+                "img": "images/settings/CoinOff.png",
+                "img_mods": "@disabled",
+                "codes": "opt_skill_replace_split,opt_skill_replace_split_false"
+            },
+            {
+                "name": "Skill Replacement is split by tiers",
+                "img": "images/settings/CoinOn.png",
+                "codes": "opt_skill_replace_split,opt_skill_replace_split_true",
+                "inherit_codes": false
+            }
+        ]
+    }
+]

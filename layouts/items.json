@@ -171,12 +171,55 @@
                         "item_width": 36,
                         "rows": [
                             [
-                                "",
-                                "",
                                 "craftegosunlock",
-                                "",
+                                "opt_craft_prog",
+                                "craftego_t1",
+                                "craftego_t2",
+                                "craftego_t3",
+                                "craftego_t4",
+                                ""
+                            ],
+                            [
                                 "skillreplacementunlock",
+                                "opt_skill_replace_split",
+                                "skillreplace_1_2",
+                                "skillreplace_2_3",
+                                "skillreplace_1_3",
                                 "",
+                                ""
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "durante_grid_horizontal": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "2, 2",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 36,
+                        "item_width": 36,
+                        "rows": [
+                            [
+                                "",
+                                "Pigritia",
+                                "Superbia",
+                                "Morositas",
+                                "Ira",
+                                "Luxuria",
                                 ""
                             ]
                         ]

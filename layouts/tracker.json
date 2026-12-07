@@ -40,6 +40,15 @@
                         },
                         {
                             "type": "group",
+                            "header": "Durante Unlock",
+                            "dock": "top",
+                            "content": {
+                                "type": "layout",
+                                "key": "durante_grid_horizontal"
+                            }
+                        },
+                        {
+                            "type": "group",
                             "header": "Mirror Dungeon Buffs",
                             "dock": "top",
                             "content": {
