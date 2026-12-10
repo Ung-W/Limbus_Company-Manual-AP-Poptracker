@@ -1,6 +1,14 @@
 {
     "versions": [
         {
+            "package_version": "3.8.6",
+            "download_url": "https://github.com/Ung-W/Limbus_Company-Manual-AP-Poptracker/releases/download/v3.8.6/Limbus_Company-Manual-AP-Poptracker-3.8.6.zip",
+            "sha256": "0791e49c163202be548b17dda908d9e602f5d375ce0e819f693c2a63fe103f69",
+            "changelog": [
+                "Tears Ishmael EGO + Si Branch Meursault + Night Drifter Sinclair | S8 Spring Cultivation Bokgak"
+            ]
+        },
+        {
             "package_version": "3.8.5",
             "download_url": "https://github.com/Ung-W/Limbus_Company-Manual-AP-Poptracker/releases/download/v3.8.5/Limbus_Company-Manual-AP-Poptracker-3.8.5.zip",
             "sha256": "c69b52df452518d9be2418ca025b49b1ffda500083e6e9ee06ce612b0921bc15",
