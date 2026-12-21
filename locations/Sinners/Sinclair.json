@@ -104,6 +104,14 @@
                         ],
                         "visibility_rules": [],
                         "item_count": 1
+                    },
+                    {
+                        "name": "Night Drifter Sinclair",
+                        "access_rules": [
+                            "poise, rupture"
+                        ],
+                        "visibility_rules": [],
+                        "item_count": 1
                     }
                 ]
             },
@@ -478,6 +486,24 @@
                         "map": "Sinclair",
                         "x": 2043,
                         "y": 565,
+                        "size": 50,
+                        "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "Night Drifter Sinclair",
+                "sections": [
+                    {
+                        "name": "Access to ID",
+                        "ref": "Sinclair/000/Night Drifter Sinclair"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Sinclair",
+                        "x": 2043,
+                        "y": 1030,
                         "size": 50,
                         "shape": "rect"
                     }

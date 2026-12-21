@@ -104,6 +104,14 @@
                         ],
                         "visibility_rules": [],
                         "item_count": 1
+                    },
+                    {
+                        "name": "Si Branch Meursault",
+                        "access_rules": [
+                            "poise, rupture"
+                        ],
+                        "visibility_rules": [],
+                        "item_count": 1
                     }
                 ]
             },
@@ -437,6 +445,24 @@
                     {
                         "map": "Meursault",
                         "x": 1044,
+                        "y": 565,
+                        "size": 50,
+                        "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "Si Branch Meursault",
+                "sections": [
+                    {
+                        "name": "Access to ID",
+                        "ref": "Meursault/000/Si Branch Meursault"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Meursault",
+                        "x": 2043,
                         "y": 565,
                         "size": 50,
                         "shape": "rect"

@@ -129,6 +129,14 @@
                         ],
                         "visibility_rules": [],
                         "item_count": 1
+                    },
+                    {
+                        "name": "Tears of the Tarnished Blood",
+                        "access_rules": [
+                            "rupture, poise"
+                        ],
+                        "visibility_rules": [],
+                        "item_count": 1
                     }
                 ]
             },
@@ -307,6 +315,24 @@
                         "map": "Ishmael EGO",
                         "y": 1497,
                         "x": 703,
+                        "size": 50,
+                        "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "Tears of the Tarnished Blood - WAW",
+                "sections": [
+                    {
+                        "name": "Access to EGO",
+                        "ref": "Ishmael EGO/WAW/Tears of the Tarnished Blood"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Ishmael EGO",
+                        "y": 1497,
+                        "x": 1152,
                         "size": 50,
                         "shape": "rect"
                     }
