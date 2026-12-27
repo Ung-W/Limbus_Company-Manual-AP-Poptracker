@@ -1,6 +1,14 @@
 {
     "versions": [
         {
+            "package_version": "3.8.7",
+            "download_url": "https://github.com/Ung-W/Limbus_Company-Manual-AP-Poptracker/releases/download/v3.8.7/Limbus_Company-Manual-AP-Poptracker-3.8.7.zip",
+            "sha256": "22957f888fe83684234e56f4b10775d992994211544aa7a208080f564be079fc",
+            "changelog": [
+                "Le Noir Dyehouse Ishmael + TV Special: Christmas Shift Don Quixote| S8 Christmas Update"
+            ]
+        },
+        {
             "package_version": "3.8.6",
             "download_url": "https://github.com/Ung-W/Limbus_Company-Manual-AP-Poptracker/releases/download/v3.8.6/Limbus_Company-Manual-AP-Poptracker-3.8.6.zip",
             "sha256": "0791e49c163202be548b17dda908d9e602f5d375ce0e819f693c2a63fe103f69",

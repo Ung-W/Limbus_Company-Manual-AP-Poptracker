@@ -102,6 +102,14 @@
                         ],
                         "visibility_rules": [],
                         "item_count": 1
+                    },
+                    {
+                        "name": "TV Special: Christmas Shift",
+                        "access_rules": [
+                            "poise, tremor"
+                        ],
+                        "visibility_rules": [],
+                        "item_count": 1
                     }
                 ]
             },
@@ -271,6 +279,24 @@
                         "map": "Don Quixote EGO",
                         "y": 1033,
                         "x": 1601,
+                        "size": 50,
+                        "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "TV Special: Christmas Shift - HE",
+                "sections": [
+                    {
+                        "name": "Access to EGO",
+                        "ref": "Don Quixote EGO/HE/TV Special: Christmas Shift"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Don Quixote EGO",
+                        "y": 1033,
+                        "x": 2050,
                         "size": 50,
                         "shape": "rect"
                     }
