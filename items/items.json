@@ -17,7 +17,7 @@
     },
     {
         "name": "Skill Replacement Unlock",
-        "type": "progressive",
+        "type": "toggle",
         "img": "images/items/MDBonus/skillreplacementunlock.png",
         "initial_active_state": false,
         "overlay_align": "right",
@@ -452,6 +452,20 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "craftegosunlock"
+    },
+    {
+        "name": "Progressive Craft EGO Gift",
+        "type": "consumable",
+        "img": "images/items/MDBonus/craftegosunlock.png",
+        "min_quantity": 0,
+        "max_quantity": 4,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "craftego_prog"
     },
     {
         "name": "Craft EGO Gift Tier 1",
